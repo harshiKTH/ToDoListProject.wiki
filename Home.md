@@ -1,11 +1,11 @@
 # ToDoListProject
-This is a project written in java to handle project tasks throguh command line interface. The application allow a terminal user to CURD operations of tasks with some aditoanl fucntinalities such as sorting,makring specific task to change the current stasus. The intutive user interface provide simple and flexible methodology for an end user to maange the project tasks with convenince.
+This is a project written in java to handle project tasks through command line interface. The application allow a terminal user to CURD operations of tasks with some additional functionalities such as sorting, marking specific task to change the current status. The intuitive user interface provide simple and flexible methodology for an end user to manage the project tasks with convenience.
 
-Program is consists of following functions as decribed below.
+Program is consists of following functions as described below.
 
 1-Show Menu : 
 -------------
-Displays the user with a menu items to be chosed to execute a task. Follwong task list is displayed to the user to chose an option.
+Displays the user with a menu items to be chosen to execute a task. Following task list is displayed to the user to chose an option.
 
  (1) Show Menu
  (2) Add List Item
@@ -36,7 +36,7 @@ Entered date is already passed, Please enter a valid date !!!
 
 2-Remove a Task: 
 ----------------
-User is able to remove a task by providing task number. User is also given a option to enter a valid task number by providing number of tasks and this validates the user input untill user enters a valid task from the task list.
+User is able to remove a task by providing task number. User is also given a option to enter a valid task number by providing number of tasks and this validates the user input until user enters a valid task from the task list.
 
 Enter your choice : 
 3
